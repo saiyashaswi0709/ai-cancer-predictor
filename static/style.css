@@ -1,0 +1,76 @@
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Glass card */
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 35px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    text-align: center;
+    box-shadow: 0 0 40px rgba(0,0,0,0.6);
+    width: 320px;
+    animation: fadeIn 0.8s ease;
+}
+
+/* Title */
+h1 {
+    margin-bottom: 10px;
+}
+
+/* Inputs */
+input {
+    display: block;
+    margin: 12px auto;
+    padding: 12px;
+    width: 90%;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: rgba(255,255,255,0.1);
+    color: white;
+    transition: 0.3s;
+}
+
+input:focus {
+    background: rgba(255,255,255,0.2);
+}
+
+/* Button */
+button {
+    padding: 12px;
+    width: 100%;
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* Result */
+#result {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

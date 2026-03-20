@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Cancer Predictor</title>
+    <link rel="stylesheet" href="style.css?v=2">
+    <script src="script.js?v=2" defer></script>
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="card">
+    <h1>🧠 AI Cancer Predictor</h1>
+    <p class="subtitle">Advanced AI risk analysis</p>
+
+    <form id="form">
+        <input type="number" step="0.1" id="tumor" placeholder="Tumor size (cm)" required>
+        <input type="number" id="age" placeholder="Age" required>
+        <button type="submit">Analyze</button>
+    </form>
+
+    <div id="loader" class="loader hidden"></div>
+
+    <div id="result" class="result"></div>
+</div>
+
+<audio id="sound" src="https://www.soundjay.com/buttons/sounds/button-09.mp3"></audio>
+
+</body>
+</html>
